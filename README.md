@@ -1,22 +1,22 @@
 # Java Studies
 
-Repositório pessoal de aprendizado em Java, com foco em fundamentos de programação e engenharia de software.
+A personal Java learning repository focused on programming and software engineering fundamentals.
 
-## Roteiro de aprendizado
+## Learning roadmap
 
-- [ ] Variáveis, estruturas condicionais e repetição.
-- [ ] Métodos, arrays e coleções.
-- [ ] Classes, encapsulamento e orientação a objetos.
-- [ ] Tratamento de exceções e arquivos.
-- [ ] Testes e pequenos projetos.
+- [ ] Variables, conditional statements and loops.
+- [ ] Methods, arrays and collections.
+- [ ] Classes, encapsulation and object-oriented programming.
+- [ ] Exception handling and file operations.
+- [ ] Testing and small projects.
 
-## Como organizar os exercícios
+## Exercise structure
 
-Cada exercício deverá incluir o código, uma breve explicação do problema e instruções para execução. Para programas independentes, a compilação pode ser feita com:
+Each exercise should include the source code, a brief explanation of the problem and instructions for running it. Standalone programs can be compiled and run with:
 
 ```bash
 javac Main.java
 java Main
 ```
 
-**Status:** repositório inicial de estudos; os exercícios serão adicionados progressivamente.
+**Status:** early-stage learning repository; exercises will be added progressively.
